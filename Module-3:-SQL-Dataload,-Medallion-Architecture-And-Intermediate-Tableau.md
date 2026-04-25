@@ -10,10 +10,8 @@ This assignment also connected well to medallion architecture. The Bronze layer 
 
 Overall, this assignment helped me better understand how database preparation and Tableau reporting fit together. On the SQL side, I learned how to import large CSV files into a local SQL Server database, verify that the rows loaded correctly, export the database as a bacpac file, and deploy it to the class server. On the Tableau side, I learned how to build a trend chart with a moving average, how to use a rank table calculation in both filters and labels, and how to organize the final worksheets into a dashboard. This assignment made the full workflow much clearer, from raw data ingestion to structured visualization.
 
-<img width="1366" height="718" alt="Screenshot (541)" src="https://github.com/user-attachments/assets/629230f1-2cc2-4fa6-a5c1-bea838070175" />
+<img width="537" height="259" alt="image" src="https://github.com/user-attachments/assets/2d453ac2-564d-41f8-a248-a4525123eb58" />
+<img width="657" height="308" alt="image" src="https://github.com/user-attachments/assets/9a56eaeb-cdc4-405a-a38b-71a66f2b6832" />
+<img width="653" height="305" alt="image" src="https://github.com/user-attachments/assets/016f35df-3e58-40c0-8666-407e4241d8c0" />
+<img width="771" height="379" alt="image" src="https://github.com/user-attachments/assets/c9ee1f96-8860-48a3-9412-0f3366944344" />
 
-<img width="1366" height="715" alt="Screenshot (542)" src="https://github.com/user-attachments/assets/cab167fc-bfbe-4c73-9ceb-4314bb5432f3" />
-
-<img width="1366" height="718" alt="Screenshot (540)" src="https://github.com/user-attachments/assets/6b1ef870-0f0d-4b3b-baec-4f185ef72144" />
-
-<img width="1366" height="628" alt="Screenshot (544)" src="https://github.com/user-attachments/assets/30b09fb6-e8f3-4aae-a52a-599567bb4f87" />
