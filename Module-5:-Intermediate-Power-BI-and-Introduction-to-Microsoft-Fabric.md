@@ -11,5 +11,5 @@ Overall, I would choose Power BI by itself for smaller reporting projects where 
 <img width="1366" height="583" alt="Screenshot (611)" src="https://github.com/user-attachments/assets/1b183c2e-90ec-43cd-aac3-26a0eac6eff2" />
 <img width="1366" height="583" alt="Screenshot (612)" src="https://github.com/user-attachments/assets/1dbf1bd0-d40b-406d-8fe5-5fc515c52019" />
 <img width="902" height="531" alt="Screenshot 2" src="https://github.com/user-attachments/assets/ce204951-3806-4621-9c56-2368d697e3d7" />
-<img width="1366" height="657" alt="Screenshot 3" src="https://github.com/user-attachments/assets/a1b115cb-740a-4600-ac12-6017d5ef0017" />
+<img width="1366" height="576" alt="Screenshot (613)" src="https://github.com/user-attachments/assets/11754f40-5738-4ab1-a1f9-df68b7880681" />
 
